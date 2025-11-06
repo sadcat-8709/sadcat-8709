@@ -1,16 +1,22 @@
-## Hi there 👋
+# 🌟 Sobre mí
 
-<!--
-**sadcat-8709/sadcat-8709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 ¡Hola! Soy un **estudiante de Mecatrónica** apasionado por la **programación**, la **tecnología** y los **videojuegos** 🎮.  
+Me encanta aprender, experimentar y desarrollar ideas que mezclen la creatividad con la ingeniería 🤖💡.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Lo que me gusta
+- 💻 Aprender lenguajes de programación y crear proyectos prácticos.
+- ⚙️ Diseñar y mejorar sistemas que integren hardware y software.
+- 🎮 Jugar videojuegos e inspirarme en su diseño y lógica.
+- ✈️ Viajar y descubrir nuevas culturas y formas de pensar.
+
+---
+
+## 🎯 Mi objetivo
+Crear soluciones tecnológicas que marquen la diferencia 🌍  
+y seguir creciendo como persona, estudiante y futuro ingeniero. 💪
+
+---
+
+📫 **Conectemos:** si te interesa la programación, la robótica o los videojuegos, ¡seguro tenemos algo en común! 😄
